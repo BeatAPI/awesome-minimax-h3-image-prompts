@@ -148,7 +148,7 @@ function buildEn() {
   const galleryUrl = `https://beatapi.io/minimax-h3-image-prompts?${UTM_README}`;
   const apiUrl = `https://beatapi.io/minimax-h3-image-api?${UTM_README}`;
   const pricingUrl = `https://beatapi.io/pricing?${UTM_README}`;
-  const docsUrl = `https://docs.beatapi.io/quick-guide?${UTM_README}`;
+  const docsUrl = `https://beatapi.io/docs/quick-guide?${UTM_README}`;
 
   const navLinks = CATEGORIES.map((c) => `[${c.en} (${grouped.get(c.id).length})](#${c.id})`).join(' · ');
 
@@ -200,7 +200,7 @@ function buildZh() {
   const galleryUrl = `https://beatapi.io/zh/minimax-h3-image-prompts?${UTM_README}`;
   const apiUrl = `https://beatapi.io/zh/minimax-h3-image-api?${UTM_README}`;
   const pricingUrl = `https://beatapi.io/zh/pricing?${UTM_README}`;
-  const docsUrl = `https://docs.beatapi.io/quick-guide?${UTM_README}`;
+  const docsUrl = `https://beatapi.io/docs/quick-guide?${UTM_README}`;
 
   const navLinks = CATEGORIES.map((c) => `[${c.zh} (${grouped.get(c.id).length})](#${c.id})`).join(' · ');
 
