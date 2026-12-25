@@ -10,8 +10,8 @@ const casesData = JSON.parse(fs.readFileSync(path.join(repoRoot, 'data', 'cases.
 const showcasesData = JSON.parse(fs.readFileSync(path.join(repoRoot, 'data', 'showcases.json'), 'utf8'));
 
 const REPO = 'awesome-minimax-h3-image-prompts';
-const UTM_README = `utm_source=github&utm_medium=readme&utm_campaign=${REPO}`;
-const UTM_CARD = `utm_source=github&utm_medium=card&utm_campaign=${REPO}`;
+const UTM_README = `utm_source=github&utm_medium=referral&utm_campaign=${REPO}`;
+const UTM_CARD = `utm_source=github&utm_medium=referral&utm_campaign=${REPO}`;
 
 const CATEGORIES = [
   { id: 'official-workflows', en: 'Official workflows', zh: '官方流程', file: 'official-workflows.md' },
